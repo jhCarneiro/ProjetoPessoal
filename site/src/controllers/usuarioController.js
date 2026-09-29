@@ -6,10 +6,10 @@ function testar(req, res) {
     console.log("ENTRAMOS NA usuarioController");
     res.json("ESTAMOS FUNCIONANDO!");
 }
-
+/*atualizado */
 function listar(req, res) {
     usuarioModel.listar()
-        .then(function (resultado) {
+        .then(function (resultado) { 
             if (resultado.length > 0) {
                 res.status(200).json(resultado);
             } else {
