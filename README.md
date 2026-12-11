@@ -1,5 +1,9 @@
 # ProjetoPessoal
 
+![ProjetoPessoal — Full stack web prototype](docs/portfolio-banner.svg)
+
+![Node.js](https://img.shields.io/badge/Node.js-276039?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-242437?style=flat-square&logo=express&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-584908?style=flat-square&logo=javascript&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-2D527C?style=flat-square&logo=mysql&logoColor=white) ![Academic prototype](https://img.shields.io/badge/Academic%20prototype-553E83?style=flat-square) [![License: MIT](https://img.shields.io/badge/License%3A%20MIT-35604A?style=flat-square)](LICENSE)
+
 An academic full-stack web prototype with Portuguese-language character and story pages, account registration, sign-in and a dashboard.
 
 ## Architecture
