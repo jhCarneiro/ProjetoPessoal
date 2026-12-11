@@ -29,7 +29,13 @@ npm install
 npm start
 ```
 
-Open the address printed by the server. Follow the landing page links to browse character pages. Use local test data for account flows.
+Open the address printed by the server. The application uses `http://localhost:3333` in development mode and `http://localhost:8080` otherwise. To check that Express is serving the web pages, fetch the static landing page using the active port.
+
+```bash
+curl --fail --silent --output /dev/null http://localhost:3333/index.html
+```
+
+Browse the character pages from the landing page, then try registration and sign-in with local test data after setting up the database.
 
 ## HTTP routes
 
